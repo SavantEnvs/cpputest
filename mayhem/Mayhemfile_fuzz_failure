@@ -1,0 +1,10 @@
+project: savantenvs/cpputest
+target: fuzz_failure
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_failure/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_failure
+    libfuzzer: true
+    timeout: 5
